@@ -1,0 +1,61 @@
+###accounts signup 
+POST http://127.0.0.1:8000/user/
+Content-Type:application/json
+
+{
+    "username":"alan",
+    "password":"alan@123",
+    "phone":"12636283"
+}
+
+#token
+
+###
+POST http://127.0.0.1:8000/token/
+Content-Type: application/json
+
+
+{
+    "username":"alan",
+    "password":"alan@123"
+}
+
+
+#calorie
+###
+GET   http://127.0.0.1:8000/calories/
+Accept: application/json
+Authorization:token 1d29e2fa0feaa9fbcd3c9a6fb8636f78c213e1db
+
+
+###
+POST  http://127.0.0.1:8000/calories/
+Content-Type:application/json
+Authorization:token 1d29e2fa0feaa9fbcd3c9a6fb8636f78c213e1db
+
+{
+    "name":"chicken_biriyani",
+    "calories":1900,
+    "protein":45
+}
+
+###
+PUT http://127.0.0.1:8000/calories/1/
+Content-Type:application/json
+Authorization:token 1d29e2fa0feaa9fbcd3c9a6fb8636f78c213e1db
+
+
+
+{
+    "name":"dates_shake",
+    "calories":800,
+    "protein":45
+}
+
+#calories total
+
+###
+GET  http://127.0.0.1:8000/calories/total/
+Accept: application/json
+Authorization:token 1d29e2fa0feaa9fbcd3c9a6fb8636f78c213e1db
+
