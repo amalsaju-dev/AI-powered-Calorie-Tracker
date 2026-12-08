@@ -23,7 +23,7 @@ from accounts.views import SignUpView
 
 from calories.views import CalorieListCreateView
 from calories.views import CaloriesRetrieveUpdateDeleteView
-from calories.views import FoodSummaryView
+from calories.views import FoodSummaryView,FoodScanView
 
 
 urlpatterns = [
@@ -42,8 +42,9 @@ urlpatterns = [
 
     #total calories 
     path("calories/total/",FoodSummaryView.as_view()),
+    path("calories/scan/", FoodScanView.as_view()),
 
-      
+    
     #token
     path("token/",ObtainAuthToken.as_view()),
 ]
